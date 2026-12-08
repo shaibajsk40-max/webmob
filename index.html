@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MIND OF BILLIONAIR – Ultra-premium digital skills education and affiliate learning platform founded by Mahidul Islam." />
+  <title>MIND OF BILLIONAIR | Digital Skills & Affiliate Learning Platform</title>
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Remix Icon CDN for crisp luxury icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- FULL-PAGE ANIMATED LUXURY BACKGROUND -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bg-photo"></div>
+    <div class="bg-dark-overlay"></div>
+    <div class="bg-gradient-mesh"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <canvas id="goldParticlesCanvas"></canvas>
+  </div>
+
+  <!-- 1. PROFESSIONAL NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="MIND OF BILLIONAIR Home">
+        <div class="logo-emblem">
+          <span>MB</span>
+        </div>
+        <div class="logo-text">
+          <span class="brand-title">MIND OF BILLIONAIR</span>
+          <span class="brand-tagline">DIGITAL EXCELLENCE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#courses" class="nav-link">Courses</a>
+        <a href="#packages" class="nav-link">Packages</a>
+        <a href="#founder" class="nav-link">Founder</a>
+        <a href="#team" class="nav-link">Management</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline-gold btn-sm" id="openDashboardBtn" title="Student Portal Demo">
+          <i class="ri-dashboard-line"></i> <span>Portal</span>
+        </button>
+        <button class="btn btn-gold btn-sm" id="openAuthBtn">
+          <i class="ri-user-star-line"></i> <span>Login / Join</span>
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <i class="ri-menu-3-line"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER MENU -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <span class="brand-title">MIND OF BILLIONAIR</span>
+      <button class="close-drawer" id="closeDrawer" aria-label="Close Menu">
+        <i class="ri-close-line"></i>
+      </button>
+    </div>
+    <div class="mobile-drawer-links">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About Platform</a>
+      <a href="#why-us" class="mobile-link">Why Choose Us</a>
+      <a href="#courses" class="mobile-link">Courses</a>
+      <a href="#packages" class="mobile-link">Packages & Pricing</a>
+      <a href="#founder" class="mobile-link">Founder</a>
+      <a href="#team" class="mobile-link">Management Team</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <button class="btn btn-outline-gold w-100" id="mobileDashboardBtn">Student Dashboard (Demo)</button>
+      <button class="btn btn-gold w-100" id="mobileAuthBtn">Login / Register</button>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero section" id="home">
+      <div class="hero-light-sweep" aria-hidden="true"></div>
+      <div class="hero-rings" aria-hidden="true">
+        <span class="ring ring-1"></span>
+        <span class="ring ring-2"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-badge">
+            <i class="ri-vip-crown-2-line"></i>
+            <span>WELCOME TO MIND OF BILLIONAIR</span>
+          </div>
+
+          <h1 class="hero-heading">
+            BUILD YOUR SKILLS.<br />
+            <span class="text-gold-gradient">CREATE YOUR FUTURE.</span>
+          </h1>
+
+          <p class="hero-subheading">
+            Discover professional digital skills, explore new opportunities and develop the mindset to grow in the digital world.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#courses" class="btn btn-gold btn-lg">
+              <span>Explore Courses</span>
+              <i class="ri-arrow-right-up-line"></i>
+            </a>
+            <a href="#about" class="btn btn-glass btn-lg">
+              <i class="ri-compass-3-line"></i>
+              <span>Discover Our Platform</span>
+            </a>
+          </div>
+
+          <!-- Animated Hero Stats -->
+          <div class="hero-stats-bar">
+            <div class="hero-stat-item">
+              <h3 class="stat-number" data-target="15">0</h3><span>+</span>
+              <p>Structured Skill Modules</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="hero-stat-item">
+              <h3 class="stat-number" data-target="100">0</h3><span>%</span>
+              <p>Digital Access Anywhere</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="hero-stat-item">
+              <h3 class="stat-number" data-target="24">0</h3><span>/7</span>
+              <p>Dedicated Learner Support</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Premium Visual Showcase -->
+        <div class="hero-visual reveal">
+          <div class="hero-showcase-card glass-card">
+            <div class="showcase-image-wrap">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Digital Skills Workspace at MIND OF BILLIONAIR" loading="eager" />
+              <div class="image-gold-tint"></div>
+            </div>
+
+            <div class="showcase-card-body">
+              <div class="showcase-tag">
+                <i class="ri-sparkling-2-fill"></i> Executive Learning Ecosystem
+              </div>
+              <h4>Practical Digital & Affiliate Mastery</h4>
+              <p>Step-by-step video training, mentorship sessions, and structured skill paths crafted for modern learners.</p>
+            </div>
+
+            <!-- Floating Element 1 -->
+            <div class="floating-badge badge-top-left">
+              <div class="badge-icon"><i class="ri-award-fill"></i></div>
+              <div>
+                <strong>Verified Completion</strong>
+                <span>Digital Certificates</span>
+              </div>
+            </div>
+
+            <!-- Floating Element 2 -->
+            <div class="floating-badge badge-bottom-right">
+              <div class="badge-icon"><i class="ri-live-fill"></i></div>
+              <div>
+                <strong>Live Mentorship</strong>
+                <span>Guided Q&A Sessions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT THE PLATFORM -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-frame glass-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Modern Digital Education Workspace" loading="lazy" />
+            <div class="about-overlay-card">
+              <i class="ri-shield-star-line"></i>
+              <div>
+                <h5>MIND OF BILLIONAIR</h5>
+                <span>Structured Digital Learning Academy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-kicker">ABOUT THE PLATFORM</span>
+          <h2 class="section-title">Empowering Learners With High-Value <span class="text-gold">Digital Capabilities</span></h2>
+          <p class="section-desc">
+            <strong>MIND OF BILLIONAIR</strong> is an educational and affiliate learning ecosystem established under the leadership of <strong>Mahidul Islam</strong>. Our mission is to make practical, industry-relevant digital education accessible through structured modules and guided mentorship.
+          </p>
+          <p class="section-desc">
+            Whether you are building your foundational knowledge in digital marketing, content creation, social media branding, or communication, our platform equips you with clear frameworks and actionable learning resources.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <i class="ri-book-open-line"></i>
+              <div>
+                <h4>Structured Curriculum</h4>
+                <p>Clear, self-paced lessons organized from beginner to advanced levels.</p>
+              </div>
+            </div>
+            <div class="highlight-box">
+              <i class="ri-team-line"></i>
+              <div>
+                <h4>Supportive Community</h4>
+                <p>Learn alongside motivated peers and receive regular training updates.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#packages" class="btn btn-gold">
+            <span>View Learning Packages</span>
+            <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHY CHOOSE US -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">WHY CHOOSE US</span>
+          <h2 class="section-title">The <span class="text-gold">MIND OF BILLIONAIR</span> Standard</h2>
+          <p class="section-subtitle">Designed with clarity, transparency, and learner growth at the core of every module.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon"><i class="ri-play-circle-line"></i></div>
+            <h3>Self-Paced HD Lessons</h3>
+            <p>Access recorded training modules anytime on mobile, tablet, or desktop without rigid schedules.</p>
+          </div>
+
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon"><i class="ri-compasses-2-line"></i></div>
+            <h3>Practical Frameworks</h3>
+            <p>Focused on real-world digital workflows, communication, and ethical affiliate education.</p>
+          </div>
+
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon"><i class="ri-customer-service-2-line"></i></div>
+            <h3>Training & Helpdesk</h3>
+            <p>Dedicated learner assistance and regular orientation webinars to keep you on track.</p>
+          </div>
+
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon"><i class="ri-medal-line"></i></div>
+            <h3>Completion Certificates</h3>
+            <p>Earn a MIND OF BILLIONAIR certificate upon finishing your selected course modules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DIGITAL SKILLS CATEGORIES -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">SKILL DOMAINS</span>
+          <h2 class="section-title">Explore Digital <span class="text-gold">Categories</span></h2>
+          <p class="section-subtitle">Select a domain to filter featured courses or explore all available tracks.</p>
+        </div>
+
+        <div class="category-pills reveal" id="categoryFilterBar">
+          <button class="cat-pill active" data-filter="all">
+            <i class="ri-apps-2-line"></i> All Skills
+          </button>
+          <button class="cat-pill" data-filter="marketing">
+            <i class="ri-megaphone-line"></i> Digital Marketing
+          </button>
+          <button class="cat-pill" data-filter="branding">
+            <i class="ri-instagram-line"></i> Social Media & Branding
+          </button>
+          <button class="cat-pill" data-filter="content">
+            <i class="ri-movie-2-line"></i> Content & Video Creation
+          </button>
+          <button class="cat-pill" data-filter="communication">
+            <i class="ri-chat-voice-line"></i> Sales & Communication
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FEATURED COURSES -->
+    <section class="section pt-0" id="courses">
+      <div class="container">
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Course 1 -->
+          <article class="course-card glass-card reveal" data-category="marketing">
+            <div class="course-thumb">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Digital Marketing Foundations" loading="lazy" />
+              <span class="course-badge">Digital Marketing</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span><i class="ri-time-line"></i> 12 Modules</span>
+                <span><i class="ri-bar-chart-line"></i> Beginner – Pro</span>
+              </div>
+              <h3>Digital Marketing Foundations</h3>
+              <p>Understand online customer journeys, funnel structure, audience targeting, and ethical digital promotion.</p>
+              <div class="course-footer">
+                <button class="btn btn-outline-gold btn-sm view-course-btn" data-course="0">
+                  <span>Course Details</span>
+                  <i class="ri-eye-line"></i>
+                </button>
+                <a href="#packages" class="btn btn-gold btn-sm">Enroll via Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 2 -->
+          <article class="course-card glass-card reveal" data-category="branding">
+            <div class="course-thumb">
+              <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80" alt="Social Media & Personal Branding" loading="lazy" />
+              <span class="course-badge">Social Media & Branding</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span><i class="ri-time-line"></i> 10 Modules</span>
+                <span><i class="ri-bar-chart-line"></i> All Levels</span>
+              </div>
+              <h3>Personal Branding & Profile Mastery</h3>
+              <p>Build a credible digital presence across Instagram, LinkedIn, and YouTube with cohesive visual identity.</p>
+              <div class="course-footer">
+                <button class="btn btn-outline-gold btn-sm view-course-btn" data-course="1">
+                  <span>Course Details</span>
+                  <i class="ri-eye-line"></i>
+                </button>
+                <a href="#packages" class="btn btn-gold btn-sm">Enroll via Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 3 -->
+          <article class="course-card glass-card reveal" data-category="content">
+            <div class="course-thumb">
+              <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" alt="Short-Form Video & Reels Production" loading="lazy" />
+              <span class="course-badge">Content & Video Creation</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span><i class="ri-time-line"></i> 14 Modules</span>
+                <span><i class="ri-bar-chart-line"></i> Hands-On</span>
+              </div>
+              <h3>Short-Form Video & Mobile Editing</h3>
+              <p>Script, record, and edit engaging educational reels and promotional graphics directly from your smartphone.</p>
+              <div class="course-footer">
+                <button class="btn btn-outline-gold btn-sm view-course-btn" data-course="2">
+                  <span>Course Details</span>
+                  <i class="ri-eye-line"></i>
+                </button>
+                <a href="#packages" class="btn btn-gold btn-sm">Enroll via Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 4 -->
+          <article class="course-card glass-card reveal" data-category="communication">
+            <div class="course-thumb">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Communication & Presentation Skills" loading="lazy" />
+              <span class="course-badge">Sales & Communication</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span><i class="ri-time-line"></i> 9 Modules</span>
+                <span><i class="ri-bar-chart-line"></i> Essential</span>
+              </div>
+              <h3>Persuasive Communication & Etiquette</h3>
+              <p>Master confident public speaking, consultative conversations, and professional client follow-up practices.</p>
+              <div class="course-footer">
+                <button class="btn btn-outline-gold btn-sm view-course-btn" data-course="3">
+                  <span>Course Details</span>
+                  <i class="ri-eye-line"></i>
+                </button>
+                <a href="#packages" class="btn btn-gold btn-sm">Enroll via Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 5 -->
+          <article class="course-card glass-card reveal" data-category="marketing">
+            <div class="course-thumb">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Affiliate Ecosystem Fundamentals" loading="lazy" />
+              <span class="course-badge">Digital Marketing</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span><i class="ri-time-line"></i> 11 Modules</span>
+                <span><i class="ri-bar-chart-line"></i> Structured</span>
+              </div>
+              <h3>Affiliate Ecosystem & Lead Nurturing</h3>
+              <p>Learn how digital affiliate programs operate, ethical referral principles, and organic community building.</p>
+              <div class="course-footer">
+                <button class="btn btn-outline-gold btn-sm view-course-btn" data-course="4">
+                  <span>Course Details</span>
+                  <i class="ri-eye-line"></i>
+                </button>
+                <a href="#packages" class="btn btn-gold btn-sm">Enroll via Package</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 6 -->
+          <article class="course-card glass-card reveal" data-category="content">
+            <div class="course-thumb">
+              <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" alt="Graphic Design & Canva Mastery" loading="lazy" />
+              <span class="course-badge">Content & Video Creation</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span><i class="ri-time-line"></i> 8 Modules</span>
+                <span><i class="ri-bar-chart-line"></i> Creative</span>
+              </div>
+              <h3>Visual Design & Brand Typography</h3>
+              <p>Design scroll-stopping carousels, thumbnails, and posters using modern layout and color principles.</p>
+              <div class="course-footer">
+                <button class="btn btn-outline-gold btn-sm view-course-btn" data-course="5">
+                  <span>Course Details</span>
+                  <i class="ri-eye-line"></i>
+                </button>
+                <a href="#packages" class="btn btn-gold btn-sm">Enroll via Package</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LEARNING BENEFITS & TRAINING SUPPORT -->
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="benefits-wrapper glass-card reveal">
+          <div class="benefits-left">
+            <span class="section-kicker">LEARNING BENEFITS & SUPPORT</span>
+            <h2 class="section-title">Everything You Need to <span class="text-gold">Learn With Confidence</span></h2>
+            <p class="section-desc">
+              Every package at MIND OF BILLIONAIR combines structured digital courses with guided training sessions and responsive student support.
+            </p>
+
+            <ul class="benefits-checklist">
+              <li><i class="ri-checkbox-circle-fill"></i> Lifetime access to enrolled recorded modules</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Weekly live orientation & skill-building sessions</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Dedicated support desk for technical & course queries</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Mobile-friendly student learning dashboard</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Downloadable MIND OF BILLIONAIR completion certificate</li>
+            </ul>
+          </div>
+
+          <div class="benefits-right">
+            <div class="support-card">
+              <div class="support-icon"><i class="ri-award-line"></i></div>
+              <h4>Certificate Preview</h4>
+              <p>Inspect how your official completion certificate looks upon finishing a course.</p>
+              <button class="btn btn-outline-gold btn-sm" id="openCertificateBtn">
+                <i class="ri-file-paper-2-line"></i> Preview Sample Certificate
+              </button>
+            </div>
+
+            <div class="support-card">
+              <div class="support-icon"><i class="ri-secure-payment-line"></i></div>
+              <h4>Transparent Enrollment</h4>
+              <p>Review clear package inclusions, pricing, and step-by-step enrollment flow before joining.</p>
+              <a href="#payment-process" class="btn btn-glass btn-sm">
+                <i class="ri-information-line"></i> How Enrollment Works
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PLATFORM STATISTICS -->
+    <section class="section stats-banner-section">
+      <div class="container">
+        <div class="stats-grid glass-card reveal">
+          <div class="stat-box">
+            <i class="ri-book-2-line"></i>
+            <div class="stat-val"><span class="stat-number" data-target="6">0</span>+</div>
+            <p>Core Digital Skill Tracks</p>
+          </div>
+          <div class="stat-box">
+            <i class="ri-video-on-line"></i>
+            <div class="stat-val"><span class="stat-number" data-target="60">0</span>+</div>
+            <p>HD Video Lessons</p>
+          </div>
+          <div class="stat-box">
+            <i class="ri-stack-line"></i>
+            <div class="stat-val"><span class="stat-number" data-target="4">0</span></div>
+            <p>Curated Learning Packages</p>
+          </div>
+          <div class="stat-box">
+            <i class="ri-customer-service-line"></i>
+            <div class="stat-val"><span class="stat-number" data-target="100">0</span>%</div>
+            <p>Guided Onboarding Support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PRICING AND PACKAGES -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">PACKAGES & PRICING</span>
+          <h2 class="section-title">Choose Your <span class="text-gold">Learning Package</span></h2>
+          <p class="section-subtitle">
+            Transparent one-time educational package fees. Select the tier that aligns with your learning goals.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Package 1: Starter -->
+          <div class="pricing-card glass-card reveal">
+            <div class="pricing-header">
+              <span class="pkg-tier">FOUNDATION TIER</span>
+              <h3>Starter Package</h3>
+              <div class="price-block">
+                <span class="old-price">₹1,999</span>
+                <span class="new-price">₹999</span>
+              </div>
+              <p class="pkg-note">One-time educational enrollment fee</p>
+            </div>
+            <ul class="pkg-features">
+              <li><i class="ri-check-line"></i> <strong>Included Skills:</strong> Social Media Basics & Communication</li>
+              <li><i class="ri-check-line"></i> <strong>Course Access:</strong> 2 Core Foundation Courses</li>
+              <li><i class="ri-check-line"></i> <strong>Training:</strong> Recorded Video Modules + Weekly Q&A</li>
+              <li><i class="ri-check-line"></i> <strong>Support:</strong> Standard Email & Portal Support</li>
+              <li><i class="ri-check-line"></i> Digital Completion Certificate</li>
+            </ul>
+            <button class="btn btn-outline-gold w-100 enroll-pkg-btn" data-pkg="Starter Package" data-price="₹999">
+              Enroll in Starter
+            </button>
+          </div>
+
+          <!-- Package 2: Growth -->
+          <div class="pricing-card glass-card reveal">
+            <div class="pricing-header">
+              <span class="pkg-tier">SKILL BUILDER</span>
+              <h3>Growth Package</h3>
+              <div class="price-block">
+                <span class="old-price">₹3,999</span>
+                <span class="new-price">₹1,999</span>
+              </div>
+              <p class="pkg-note">One-time educational enrollment fee</p>
+            </div>
+            <ul class="pkg-features">
+              <li><i class="ri-check-line"></i> <strong>Included Skills:</strong> Content Creation, Canva & Branding</li>
+              <li><i class="ri-check-line"></i> <strong>Course Access:</strong> 4 Structured Skill Courses</li>
+              <li><i class="ri-check-line"></i> <strong>Training:</strong> Live Workshops + Recorded Library</li>
+              <li><i class="ri-check-line"></i> <strong>Support:</strong> Priority Learner Support Desk</li>
+              <li><i class="ri-check-line"></i> Digital Completion Certificates</li>
+            </ul>
+            <button class="btn btn-outline-gold w-100 enroll-pkg-btn" data-pkg="Growth Package" data-price="₹1,999">
+              Enroll in Growth
+            </button>
+          </div>
+
+          <!-- Package 3: Executive (Featured) -->
+          <div class="pricing-card pricing-featured glass-card reveal">
+            <div class="popular-ribbon">MOST POPULAR</div>
+            <div class="pricing-header">
+              <span class="pkg-tier">COMPLETE MASTERY</span>
+              <h3>Executive Package</h3>
+              <div class="price-block">
+                <span class="old-price">₹6,999</span>
+                <span class="new-price">₹3,499</span>
+              </div>
+              <p class="pkg-note">One-time educational enrollment fee</p>
+            </div>
+            <ul class="pkg-features">
+              <li><i class="ri-check-line"></i> <strong>Included Skills:</strong> Full Digital Marketing, Video & Affiliate Basics</li>
+              <li><i class="ri-check-line"></i> <strong>Course Access:</strong> All 6 Featured Courses Included</li>
+              <li><i class="ri-check-line"></i> <strong>Training:</strong> Weekly Live Mentorship + Recordings</li>
+              <li><i class="ri-check-line"></i> <strong>Support:</strong> Dedicated Mentor & Helpdesk Access</li>
+              <li><i class="ri-check-line"></i> All Course Completion Certificates</li>
+            </ul>
+            <button class="btn btn-gold w-100 enroll-pkg-btn" data-pkg="Executive Package" data-price="₹3,499">
+              Enroll in Executive
+            </button>
+          </div>
+
+          <!-- Package 4: Billionair Elite -->
+          <div class="pricing-card glass-card reveal">
+            <div class="pricing-header">
+              <span class="pkg-tier">ALL-ACCESS PASS</span>
+              <h3>Billionair Elite</h3>
+              <div class="price-block">
+                <span class="old-price">₹11,999</span>
+                <span class="new-price">₹5,999</span>
+              </div>
+              <p class="pkg-note">One-time educational enrollment fee</p>
+            </div>
+            <ul class="pkg-features">
+              <li><i class="ri-check-line"></i> <strong>Included Skills:</strong> Complete Digital Ecosystem + Future Updates</li>
+              <li><i class="ri-check-line"></i> <strong>Course Access:</strong> All Current & Upcoming Courses</li>
+              <li><i class="ri-check-line"></i> <strong>Training:</strong> VIP Live Bootcamps & Leadership Sessions</li>
+              <li><i class="ri-check-line"></i> <strong>Support:</strong> Fast-Track Dedicated Support</li>
+              <li><i class="ri-check-line"></i> Verified Master Completion Portfolio</li>
+            </ul>
+            <button class="btn btn-outline-gold w-100 enroll-pkg-btn" data-pkg="Billionair Elite" data-price="₹5,999">
+              Enroll in Elite
+            </button>
+          </div>
+        </div>
+
+        <p class="disclaimer-note text-center">
+          *Note: Package fees cover educational courses, training sessions, and platform support. Individual results depend on personal effort, consistency, and skill application; no specific financial returns are guaranteed.
+        </p>
+      </div>
+    </section>
+
+    <!-- 10. HOW THE PLATFORM WORKS & PAYMENT PROCESS -->
+    <section class="section" id="payment-process">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">STEP-BY-STEP JOURNEY</span>
+          <h2 class="section-title">How <span class="text-gold">MIND OF BILLIONAIR</span> Works</h2>
+          <p class="section-subtitle">A simple, transparent 4-step process from registration to certification.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card glass-card reveal">
+            <span class="step-num">01</span>
+            <h4>Create Your Account</h4>
+            <p>Register on the MIND OF BILLIONAIR portal with your basic details to set up your learner profile.</p>
+          </div>
+
+          <div class="step-card glass-card reveal">
+            <span class="step-num">02</span>
+            <h4>Select a Learning Package</h4>
+            <p>Compare package inclusions and complete your transparent checkout via supported digital payment methods.</p>
+          </div>
+
+          <div class="step-card glass-card reveal">
+            <span class="step-num">03</span>
+            <h4>Learn & Attend Training</h4>
+            <p>Access HD video courses inside your dashboard and join scheduled live training sessions.</p>
+          </div>
+
+          <div class="step-card glass-card reveal">
+            <span class="step-num">04</span>
+            <h4>Earn Your Certificate</h4>
+            <p>Complete module assessments and download your official MIND OF BILLIONAIR certificate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. STUDENT TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">LEARNER EXPERIENCES</span>
+          <h2 class="section-title">What Our <span class="text-gold">Students Say</span></h2>
+          <p class="section-subtitle">Feedback from learners developing their digital skills on MIND OF BILLIONAIR.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card glass-card reveal">
+            <div class="stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="quote">
+              "The Personal Branding and Mobile Video Editing modules gave me a clear structure to organize my social media presence. Everything is explained step by step without unnecessary jargon."
+            </p>
+            <div class="student-info">
+              <div class="student-avatar">AR</div>
+              <div>
+                <h5>Aarav Sharma</h5>
+                <span>Executive Package Learner</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card reveal">
+            <div class="stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="quote">
+              "As a college student, being able to watch lessons on my phone and join evening Q&A sessions made learning digital marketing practical and manageable alongside my studies."
+            </p>
+            <div class="student-info">
+              <div class="student-avatar">NK</div>
+              <div>
+                <h5>Nadia Khan</h5>
+                <span>Growth Package Learner</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card reveal">
+            <div class="stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="quote">
+              "The Persuasive Communication and Visual Design lessons improved how I present my work online. The support team is prompt whenever I have a question about a module."
+            </p>
+            <div class="student-info">
+              <div class="student-avatar">RV</div>
+              <div>
+                <h5>Rohan Verma</h5>
+                <span>Billionair Elite Learner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FOUNDER INTRODUCTION -->
+    <section class="section" id="founder">
+      <div class="container">
+        <div class="founder-card glass-card reveal">
+          <div class="founder-glow" aria-hidden="true"></div>
+          <div class="founder-grid">
+            <div class="founder-portrait-wrap">
+              <div class="founder-portrait-border">
+                <div class="founder-placeholder">
+                  <i class="ri-user-tie-line"></i>
+                  <span>FOUNDER PORTRAIT</span>
+                  <small>Mahidul Islam</small>
+                </div>
+              </div>
+              <div class="founder-badge-plate">
+                <strong>Mahidul Islam</strong>
+                <span>Founder & Director</span>
+              </div>
+            </div>
+
+            <div class="founder-details">
+              <span class="section-kicker">LEADERSHIP & VISION</span>
+              <h2 class="section-title">Meet <span class="text-gold">Mahidul Islam</span></h2>
+              <p class="founder-role">Founder & Director — MIND OF BILLIONAIR</p>
+
+              <p class="section-desc">
+                <strong>Mahidul Islam</strong> founded <strong>MIND OF BILLIONAIR</strong> with a clear purpose: to build a structured, accessible digital education platform where learners can develop practical digital skills, professional communication, and a growth-oriented mindset.
+              </p>
+
+              <div class="vision-mission-grid">
+                <div class="vm-box">
+                  <h4><i class="ri-eye-2-line"></i> Our Vision</h4>
+                  <p>To cultivate a community of disciplined, skilled digital learners prepared to navigate and grow within the modern digital economy.</p>
+                </div>
+                <div class="vm-box">
+                  <h4><i class="ri-flag-2-line"></i> Our Mission</h4>
+                  <p>To deliver transparent, high-quality skill training, ethical affiliate education, and continuous mentorship across every learning tier.</p>
+                </div>
+              </div>
+
+              <blockquote class="founder-quote">
+                "True progress begins when structured knowledge meets consistent daily action. At MIND OF BILLIONAIR, we focus on equipping you with skills that stay with you for life."
+                <cite>— Mahidul Islam, Founder & Director</cite>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. MANAGEMENT TEAM -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">LEADERSHIP & OPERATIONS</span>
+          <h2 class="section-title">MIND OF BILLIONAIR <span class="text-gold">Management Team</span></h2>
+          <p class="section-subtitle">Dedicated leadership overseeing curriculum quality, learner operations, and platform growth.</p>
+        </div>
+
+        <div class="team-grid">
+          <!-- 1. Founder -->
+          <div class="team-card glass-card reveal">
+            <div class="team-avatar-placeholder">
+              <i class="ri-vip-crown-line"></i>
+            </div>
+            <span class="team-role">Founder & Director</span>
+            <h4>Mahidul Islam</h4>
+            <p>Leads overall platform vision, strategic direction, and educational standards at MIND OF BILLIONAIR.</p>
+            <div class="team-socials">
+              <a href="#team" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="#team" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            </div>
+          </div>
+
+          <!-- 2. Co-Founder -->
+          <div class="team-card glass-card reveal">
+            <div class="team-avatar-placeholder">
+              <i class="ri-user-star-line"></i>
+            </div>
+            <span class="team-role">Co-Founder</span>
+            <h4>[Co-Founder Name]</h4>
+            <p>Collaborates on platform expansion, strategic partnerships, and learner ecosystem initiatives.</p>
+            <div class="team-socials">
+              <a href="#team" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="#team" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            </div>
+          </div>
+
+          <!-- 3. Managing Director -->
+          <div class="team-card glass-card reveal">
+            <div class="team-avatar-placeholder">
+              <i class="ri-briefcase-4-line"></i>
+            </div>
+            <span class="team-role">Managing Director</span>
+            <h4>[Managing Director Name]</h4>
+            <p>Oversees executive governance, organizational planning, and institutional quality assurance.</p>
+            <div class="team-socials">
+              <a href="#team" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="#team" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            </div>
+          </div>
+
+          <!-- 4. Business Development Manager -->
+          <div class="team-card glass-card reveal">
+            <div class="team-avatar-placeholder">
+              <i class="ri-line-chart-line"></i>
+            </div>
+            <span class="team-role">Business Development Manager</span>
+            <h4>[Business Development Manager Name]</h4>
+            <p>Drives community outreach, affiliate program coordination, and strategic growth opportunities.</p>
+            <div class="team-socials">
+              <a href="#team" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="#team" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            </div>
+          </div>
+
+          <!-- 5. Marketing Manager -->
+          <div class="team-card glass-card reveal">
+            <div class="team-avatar-placeholder">
+              <i class="ri-megaphone-line"></i>
+            </div>
+            <span class="team-role">Marketing Manager</span>
+            <h4>[Marketing Manager Name]</h4>
+            <p>Manages brand communications, digital campaigns, and official social media presence.</p>
+            <div class="team-socials">
+              <a href="#team" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="#team" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            </div>
+          </div>
+
+          <!-- 6. Training Manager -->
+          <div class="team-card glass-card reveal">
+            <div class="team-avatar-placeholder">
+              <i class="ri-presentation-line"></i>
+            </div>
+            <span class="team-role">Training Manager</span>
+            <h4>[Training Manager Name]</h4>
+            <p>Coordinates course curriculum updates, live workshops, and mentor training sessions.</p>
+            <div class="team-socials">
+              <a href="#team" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="#team" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            </div>
+          </div>
+
+          <!-- 7. Operations Manager -->
+          <div class="team-card glass-card reveal">
+            <div class="team-avatar-placeholder">
+              <i class="ri-settings-4-line"></i>
+            </div>
+            <span class="team-role">Operations Manager</span>
+            <h4>[Operations Manager Name]</h4>
+            <p>Ensures smooth daily platform operations, student onboarding, and helpdesk responsiveness.</p>
+            <div class="team-socials">
+              <a href="#team" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="#team" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. FREQUENTLY ASKED QUESTIONS -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">GOT QUESTIONS?</span>
+          <h2 class="section-title">Frequently Asked <span class="text-gold">Questions</span></h2>
+          <p class="section-subtitle">Clear answers about MIND OF BILLIONAIR courses, packages, and learner support.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item glass-card">
+            <button class="faq-question">
+              <span>What is MIND OF BILLIONAIR?</span>
+              <i class="ri-add-line"></i>
+            </button>
+            <div class="faq-answer">
+              <p>MIND OF BILLIONAIR is an online digital skills education and affiliate learning platform founded by Mahidul Islam. It offers structured video courses, live training sessions, and learner support across digital marketing, branding, video editing, and communication.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card">
+            <button class="faq-question">
+              <span>Can I access the courses on my smartphone?</span>
+              <i class="ri-add-line"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. The MIND OF BILLIONAIR platform is fully responsive and optimized for Android smartphones, iPhones, tablets, laptops, and desktop computers.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card">
+            <button class="faq-question">
+              <span>Is the package fee a one-time payment or a monthly subscription?</span>
+              <i class="ri-add-line"></i>
+            </button>
+            <div class="faq-answer">
+              <p>All listed learning packages (Starter, Growth, Executive, and Billionair Elite) require only a one-time educational enrollment fee with no recurring monthly charges.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card">
+            <button class="faq-question">
+              <span>Will I receive a certificate after completing a course?</span>
+              <i class="ri-add-line"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Upon completing your enrolled course modules, you receive a MIND OF BILLIONAIR digital certificate of completion.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card">
+            <button class="faq-question">
+              <span>How do I get help if I face any issues during learning?</span>
+              <i class="ri-add-line"></i>
+            </button>
+            <div class="faq-answer">
+              <p>You can reach out through the Student Portal support desk or attend our weekly live Q&A orientation sessions guided by our training team.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. CALL-TO-ACTION SECTION -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-banner glass-card reveal">
+          <div class="cta-content">
+            <span class="section-kicker">START YOUR JOURNEY TODAY</span>
+            <h2>Ready to Build In-Demand Digital Skills With <span class="text-gold">MIND OF BILLIONAIR</span>?</h2>
+            <p>Join our structured learning community, master practical digital tools, and step forward with clarity and confidence.</p>
+            <div class="cta-buttons">
+              <a href="#packages" class="btn btn-gold btn-lg">
+                <span>Explore Packages</span>
+                <i class="ri-arrow-right-up-line"></i>
+              </a>
+              <button class="btn btn-outline-gold btn-lg" id="ctaAuthBtn">
+                <span>Create Learner Account</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 16. PROFESSIONAL MULTI-COLUMN FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="#home" class="brand-logo">
+          <div class="logo-emblem"><span>MB</span></div>
+          <div class="logo-text">
+            <span class="brand-title">MIND OF BILLIONAIR</span>
+            <span class="brand-tagline">DIGITAL EXCELLENCE</span>
+          </div>
+        </a>
+        <p class="footer-about">
+          MIND OF BILLIONAIR is an educational digital skills and affiliate learning platform founded by Mahidul Islam, dedicated to practical skill development and ethical digital growth.
+        </p>
+        <div class="footer-socials">
+          <a href="#footer" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+          <a href="#footer" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
+          <a href="#footer" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+          <a href="#footer" aria-label="Telegram"><i class="ri-telegram-fill"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Platform</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#founder">Founder Message</a></li>
+          <li><a href="#team">Management Team</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Featured Courses</h4>
+        <ul>
+          <li><a href="#courses">Digital Marketing Foundations</a></li>
+          <li><a href="#courses">Personal Branding Mastery</a></li>
+          <li><a href="#courses">Short-Form Video Editing</a></li>
+          <li><a href="#courses">Persuasive Communication</a></li>
+          <li><a href="#courses">Affiliate Ecosystem Basics</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Packages & Legal</h4>
+        <ul>
+          <li><a href="#packages">Starter Package (₹999)</a></li>
+          <li><a href="#packages">Growth Package (₹1,999)</a></li>
+          <li><a href="#packages">Executive Package (₹3,499)</a></li>
+          <li><a href="#packages">Billionair Elite (₹5,999)</a></li>
+          <li><button class="footer-link-btn" data-legal="privacy">Privacy Policy</button></li>
+          <li><button class="footer-link-btn" data-legal="terms">Terms & Conditions</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Information</h4>
+        <ul class="contact-list">
+          <li><i class="ri-user-3-line"></i> Founder: Mahidul Islam</li>
+          <li><i class="ri-mail-line"></i> support@mindofbillionair.com</li>
+          <li><i class="ri-time-line"></i> Mon – Sat: 10:00 AM – 7:00 PM IST</li>
+          <li><i class="ri-global-line"></i> Online Digital Learning Portal</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>© 2026 MIND OF BILLIONAIR. All Rights Reserved.</p>
+        <p class="footer-sub-note">Founded by Mahidul Islam • Educational & Digital Skills Platform</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE MODALS (DEMO AUTH, COURSE DETAILS, DASHBOARD,
+       CERTIFICATE PREVIEW, ENROLLMENT CHECKOUT, LEGAL POLICIES)
+       ========================================================= -->
+
+  <!-- MODAL 1: DEMO LOGIN / SIGNUP / FORGOT PASSWORD -->
+  <div class="modal-backdrop" id="authModal">
+    <div class="modal-box glass-card">
+      <button class="modal-close" data-close="authModal" aria-label="Close"><i class="ri-close-line"></i></button>
+
+      <div class="demo-notice-pill">
+        <i class="ri-information-line"></i> Frontend UI Preview — Demo Authentication Only
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-view="loginView">Login</button>
+        <button class="auth-tab" data-auth-view="signupView">Sign Up</button>
+        <button class="auth-tab" data-auth-view="forgotView">Forgot Password</button>
+      </div>
+
+      <!-- Login Form -->
+      <form class="auth-form active" id="loginView">
+        <h3>Welcome Back</h3>
+        <p class="auth-sub">Sign in to preview your MIND OF BILLIONAIR student dashboard.</p>
+
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" placeholder="learner@mindofbillionair.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="loginPass">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="loginPass" placeholder="Enter your password" required />
+            <button type="button" class="toggle-pass" data-target="loginPass" aria-label="Show or Hide Password">
+              <i class="ri-eye-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-gold w-100">Login to Demo Portal</button>
+      </form>
+
+      <!-- Signup Form -->
+      <form class="auth-form" id="signupView">
+        <h3>Create Learner Account</h3>
+        <p class="auth-sub">Register to explore course previews and package enrollment flow.</p>
+
+        <div class="form-group">
+          <label for="signupName">Full Name</label>
+          <input type="text" id="signupName" placeholder="Your Full Name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="signupEmail">Email Address</label>
+          <input type="email" id="signupEmail" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="signupPass">Create Password</label>
+          <div class="password-wrap">
+            <input type="password" id="signupPass" placeholder="Minimum 8 characters" required />
+            <button type="button" class="toggle-pass" data-target="signupPass" aria-label="Show or Hide Password">
+              <i class="ri-eye-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-gold w-100">Create Demo Account</button>
+      </form>
+
+      <!-- Forgot Password Form -->
+      <form class="auth-form" id="forgotView">
+        <h3>Reset Password</h3>
+        <p class="auth-sub">Enter your registered email to simulate a password reset link.</p>
+
+        <div class="form-group">
+          <label for="forgotEmail">Registered Email</label>
+          <input type="email" id="forgotEmail" placeholder="learner@mindofbillionair.com" required />
+        </div>
+
+        <button type="submit" class="btn btn-gold w-100">Send Demo Reset Link</button>
+      </form>
+
+      <div class="auth-feedback" id="authFeedback"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: COURSE DETAILS -->
+  <div class="modal-backdrop" id="courseModal">
+    <div class="modal-box glass-card modal-lg">
+      <button class="modal-close" data-close="courseModal" aria-label="Close"><i class="ri-close-line"></i></button>
+      <div id="courseModalContent"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: STUDENT DASHBOARD DESIGN (DEMO) -->
+  <div class="modal-backdrop" id="dashboardModal">
+    <div class="modal-box glass-card modal-xl">
+      <button class="modal-close" data-close="dashboardModal" aria-label="Close"><i class="ri-close-line"></i></button>
+      <div class="demo-notice-pill">
+        <i class="ri-layout-masonry-line"></i> Student Portal Interface Preview (Simulated Sample Data)
+      </div>
+
+      <div class="dash-header">
+        <div>
+          <h3>Welcome, <span class="text-gold" id="dashUserName">Learner Preview</span></h3>
+          <p>Active Tier: <strong>Executive Package</strong> • MIND OF BILLIONAIR Academy</p>
+        </div>
+        <button class="btn btn-outline-gold btn-sm" id="dashViewCertBtn">
+          <i class="ri-award-line"></i> View Sample Certificate
+        </button>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <span>Enrolled Courses</span>
+          <strong>6 / 6</strong>
+        </div>
+        <div class="dash-stat-card">
+          <span>Overall Progress</span>
+          <strong>68%</strong>
+        </div>
+        <div class="dash-stat-card">
+          <span>Next Live Session</span>
+          <strong>Saturday, 7:00 PM</strong>
+        </div>
+      </div>
+
+      <h4 class="dash-section-title">Your Active Modules</h4>
+      <div class="dash-course-list">
+        <div class="dash-course-row">
+          <div>
+            <strong>Digital Marketing Foundations</strong>
+            <span>9 of 12 lessons completed</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 75%;"></div></div>
+        </div>
+        <div class="dash-course-row">
+          <div>
+            <strong>Personal Branding & Profile Mastery</strong>
+            <span>8 of 10 lessons completed</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+        </div>
+        <div class="dash-course-row">
+          <div>
+            <strong>Short-Form Video & Mobile Editing</strong>
+            <span>7 of 14 lessons completed</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 50%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: SAMPLE CERTIFICATE PREVIEW -->
+  <div class="modal-backdrop" id="certificateModal">
+    <div class="modal-box glass-card modal-lg">
+      <button class="modal-close" data-close="certificateModal" aria-label="Close"><i class="ri-close-line"></i></button>
+      <div class="demo-notice-pill">
+        <i class="ri-shield-check-line"></i> Sample Certificate Template (No live backend verification)
+      </div>
+
+      <div class="certificate-sheet">
+        <div class="cert-border">
+          <span class="cert-brand">MIND OF BILLIONAIR</span>
+          <h2>CERTIFICATE OF COMPLETION</h2>
+          <p class="cert-presented">THIS CERTIFICATE IS PROUDLY PRESENTED TO</p>
+          <div class="cert-recipient" id="certRecipientName">LEARNER NAME</div>
+          <p class="cert-desc">
+            for successfully completing the structured digital skills curriculum in
+            <strong>Digital Marketing & Personal Branding</strong> at MIND OF BILLIONAIR.
+          </p>
+          <div class="cert-signatures">
+            <div>
+              <strong>Mahidul Islam</strong>
+              <span>Founder & Director</span>
+            </div>
+            <div class="cert-seal">
+              <i class="ri-award-fill"></i>
+            </div>
+            <div>
+              <strong>2026</strong>
+              <span>MIND OF BILLIONAIR</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: PACKAGE ENROLLMENT / PAYMENT PROCESS PREVIEW -->
+  <div class="modal-backdrop" id="enrollModal">
+    <div class="modal-box glass-card">
+      <button class="modal-close" data-close="enrollModal" aria-label="Close"><i class="ri-close-line"></i></button>
+      <div class="demo-notice-pill">
+        <i class="ri-bank-card-line"></i> Frontend Enrollment Flow Preview — No Real Payment Processed
+      </div>
+
+      <h3>Package Enrollment Summary</h3>
+      <div class="enroll-summary-box">
+        <div>
+          <span>Selected Package</span>
+          <strong id="selectedPkgName">Executive Package</strong>
+        </div>
+        <div>
+          <span>One-Time Fee</span>
+          <strong class="text-gold" id="selectedPkgPrice">₹3,499</strong>
+        </div>
+      </div>
+
+      <form id="demoCheckoutForm">
+        <div class="form-group">
+          <label for="checkoutName">Student Full Name</label>
+          <input type="text" id="checkoutName" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="checkoutEmail">Email for Course Access</label>
+          <input type="email" id="checkoutEmail" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="checkoutMethod">Preferred Payment Method (UI Preview)</label>
+          <select id="checkoutMethod">
+            <option>UPI / QR Payment</option>
+            <option>Debit / Credit Card</option>
+            <option>Net Banking</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-gold w-100">Simulate Enrollment Step</button>
+      </form>
+      <div class="auth-feedback" id="checkoutFeedback"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 6: PRIVACY POLICY & TERMS -->
+  <div class="modal-backdrop" id="legalModal">
+    <div class="modal-box glass-card modal-lg">
+      <button class="modal-close" data-close="legalModal" aria-label="Close"><i class="ri-close-line"></i></button>
+      <div id="legalModalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
